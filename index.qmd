@@ -1,0 +1,181 @@
+
+---
+title: "Shopify to Google Merchant Center Connection Lab"
+
+subtitle: "OACP-W06 | Connecting a Shopify Practice Store to Google Merchant Center"
+
+author: "Carmen Jimenez Rodriguez"
+date: today
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    toc: true
+    toc-title: "Table of Contents"
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    smooth-scroll: true
+    embed-resources: true
+    page-layout: full
+
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+
+# Introduction
+
+This report documents my attempt to connect my Shopify practice store, **CaliFresh**, to Google Merchant Center using Shopify’s **Google & YouTube** sales channel. The purpose of this assignment was not to receive final Google approval, publish products, or run ads. Instead, the goal was to experience the setup process, document what happened, identify setup barriers, and evaluate what a real retailer would need before using Google Merchant Center successfully.
+
+CaliFresh is a practice e-commerce store created in Shopify. The store sells farm-inspired grocery products such as fresh strawberries, organic local honey, farm fresh whole milk, and a family farm bundle. Because the catalog includes physical grocery products, CaliFresh is a useful practice example for understanding how Shopify product data could connect to Google Merchant Center and Google Shopping.
+
+# Shopify Practice Store
+CaliFresh is a Shopify practice store designed to simulate a small online grocery retailer that sells locally sourced farm products. The store includes several products with titles, descriptions, prices, and images to resemble a realistic e-commerce catalog. During the preparation phase, additional pages were created to improve store credibility, including an **About Us** page and a **Contact** page. Basic store policies, including contact information, shipping, return, and privacy policies, were also reviewed and updated before attempting the Google Merchant Center connection.
+
+The goal of preparing the store was to ensure that it contained the essential information that Google typically evaluates before allowing products to appear in Google Shopping listings.
+
+![Homepage of the CaliFresh Shopify practice store.](images/califresh-homepage.png){width=80%}
+
+Figure 1 shows the homepage of the CaliFresh Shopify practice store, including the main navigation menu, featured products, and promotional banner designed to simulate a professional online grocery store.
+
+
+
+
+**Product Catalog**
+
+![Example of a CaliFresh product page showing product information, price, and image.](images/califresh-product-page.png){width=80%}
+
+Figure 2 presents an example of a product page from the CaliFresh Shopify store, including the product image, title, price, product description, and purchasing options. This information represents the type of product data that Google Merchant Center evaluates before displaying products through Google Shopping.
+
+| Store Component | Status |
+|:----------------|:------:|
+| Product Catalog | ✅ |
+| Product Images | ✅ |
+| Product Descriptions | ✅ |
+| About Us Page | ✅ |
+| Contact Page | ✅ |
+| Privacy Policy | ✅ |
+| Shipping Policy | ✅ |
+| Return Policy | ✅ |
+
+::: {.callout-note}
+## Store Preparation
+
+Before attempting the Google Merchant Center connection, the Shopify store was reviewed and updated to include the essential information that Google typically evaluates during merchant verification. Preparing the store beforehand helped identify potential issues before beginning the connection process.
+:::
+
+# Google Merchant Center Connection Attempt
+
+After preparing the Shopify practice store, the next step was to connect CaliFresh to Google Merchant Center using Shopify's Google & YouTube sales channel. The setup process guided the connection between Shopify and Google, allowing the store to share product information and begin the Merchant Center configuration process.
+
+The objective of this step was to understand how Shopify integrates with Google Merchant Center and to identify any setup requirements before products could become eligible for Google Shopping.
+
+## Google & YouTube Sales Channel
+
+![Google & YouTube sales channel connection.](images/google-youtube-connect.png){width=80%}
+
+Figure 5 shows the Google & YouTube sales channel used to initiate the connection between Shopify and Google Merchant Center. This channel serves as the primary integration tool that allows Shopify stores to synchronize product information with Google's merchant platform.
+
+## Google Account Authorization
+
+![Google account authorization permissions.](images/google-account-permissions.png){width=80%}
+
+Figure 6 shows the Google authorization screen requesting permission for Shopify to access several Google services, including Google Merchant Center, Google Ads, Google Analytics, and Google Tag Manager. Granting these permissions is necessary for Shopify to communicate with Google and manage product data during the setup process.
+
+## Merchant Center Store Requirements
+
+![Google Merchant Center store requirements.](images/google-merchant-center-store-requirements.png){width=80%}
+
+Figure 7 shows the Google Merchant Center store requirements reviewed during the connection process. The setup identified several store requirements that had already been completed, including contact information and store policies. However, the process could not continue because the Shopify practice store remained password protected, preventing Google from fully verifying the website.
+
+The connection attempt demonstrated that successfully integrating Shopify with Google Merchant Center requires more than simply installing the Google & YouTube sales channel. Google also evaluates the credibility and accessibility of the online store before allowing products to become eligible for Google Shopping. This experience highlighted the importance of preparing the store, completing business information, and ensuring that the website can be publicly accessed.
+
+
+# Product Sync or Product Listing Evidence
+
+The Google & YouTube sales channel successfully connected the Shopify store to a Google account and began the Merchant Center setup process. During the setup, Google evaluated the readiness of the Shopify store before allowing product synchronization.
+
+Although the product synchronization process could not be completed, the setup process confirmed that several store requirements had already been satisfied, including product information, contact information, and store policies. However, Google required the online store to be publicly accessible before products could become eligible for Google Shopping.
+
+
+
+| Question | Result |
+|:---------|:------|
+| Was the product synchronization screen reached? | Partially |
+| Did the products synchronize successfully? | No |
+| Product synchronization status | Not completed |
+| Main reason | Shopify store remained password protected |
+| Additional observations | Google verified several store requirements before stopping the setup |
+
+# Setup Barriers and Warnings
+
+During the Google Merchant Center connection attempt, several setup requirements were successfully completed. However, the process also revealed important barriers that prevented the store from completing the Merchant Center configuration.
+
+The most significant issue was that the Shopify practice store remained password protected because it was using a development/trial plan. Google Merchant Center requires the online store to be publicly accessible so that it can verify the website and evaluate the product pages before products become eligible for Google Shopping.
+
+In addition to the password protection requirement, the setup process emphasized the importance of complete store information, business contact details, and clearly defined store policies. These elements contribute to Google's evaluation of store credibility and customer trust.
+
+| Barrier | Impact |
+|:--------|:-------|
+| Password-protected Shopify store | Prevented Google from verifying the website |
+| Public website required | Products could not become eligible for Google Shopping |
+| Store verification requirements | Merchant Center setup could not be completed |
+| Store policies and contact information | Required to improve merchant credibility |
+
+
+::: {.callout-warning}
+## Key Finding
+
+The primary obstacle during the connection attempt was not the product catalog itself, but the inability to make the Shopify practice store publicly accessible because it was using a development/trial plan.
+
+This limitation prevented Google Merchant Center from completing the website verification process and product synchronization.
+:::
+
+# Fixes Needed Before Launch
+
+| Recommended Improvement | Purpose |
+|:------------------------|:--------|
+| Upgrade the Shopify plan and remove password protection | Allow Google to verify the website |
+| Make the online store publicly accessible | Enable product eligibility for Google Shopping |
+| Review all store policies | Improve merchant credibility |
+| Verify business information | Increase customer trust and meet Google's requirements |
+| Continue Merchant Center verification | Complete product synchronization |
+
+Before launching Google Merchant Center for a real business, the Shopify store should be fully accessible to the public and contain complete business information, customer policies, and verified website ownership. Completing these improvements would allow Google to finish the verification process and evaluate products for Google Shopping eligibility.
+
+The following recommendations summarize the main improvements that should be completed before a Shopify store is ready to successfully connect with Google Merchant Center.
+
+
+::: {.callout-tip}
+## Recommendation
+
+Before investing in Google Shopping Ads, businesses should ensure that their Shopify store is publicly accessible, contains complete business information, and includes accurate product data. Addressing these requirements first can significantly improve the likelihood of a successful Google Merchant Center verification.
+:::
+
+# CPP Farm Store Reflection
+
+This assignment helped me better understand that connecting a Shopify store to Google Merchant Center involves much more than simply creating products and installing the Google & YouTube sales channel. Before products can appear on Google Shopping, Google evaluates whether the online store is complete, trustworthy, and ready for customers. Going through the setup process allowed me to see the different requirements that a business must meet before launching Google Shopping campaigns.
+
+One of the biggest lessons I learned was the importance of having a publicly accessible website. During my connection attempt, the setup could not be completed because my Shopify practice store was still password protected under the development plan. Even though I had already prepared the store by adding products, business information, and store policies, Google still required the website to be publicly available before continuing with the verification process. This showed me that preparing a store is not only about having a good product catalog but also about meeting Google's technical and business requirements.
+
+This experience will be valuable for the future CPP Farm Store consulting project. Before connecting the CPP Farm Store to Google Merchant Center, I would recommend reviewing the entire product catalog to make sure product titles, descriptions, images, prices, and inventory are complete and accurate. I would also make sure the website includes clear contact information, shipping and return policies, and that the store can be accessed publicly so Google can verify it successfully.
+
+Overall, this assignment gave me a much better understanding of how Shopify and Google Merchant Center work together. More importantly, it helped me see the preparation that is required before a business can successfully use Google Shopping. I feel much more confident about evaluating whether a Shopify store is ready for Google Merchant Center, and I believe this experience will help me contribute more effectively to the CPP Farm Store project later in the course.
+
+
+
+# Appendix
+
+## GitHub Repository
+
+**GitHub Repository URL** 
+
+
+## GitHub Pages
+
+**GitHub Pages URL**  
